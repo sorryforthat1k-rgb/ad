@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Our Telegram Channels</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .logo {
+            font-size: 3.5rem;
+            color: #0088cc;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            color: white;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .channels {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .channel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .channel-card:active {
+            transform: scale(0.98);
+        }
+
+        .channel-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .channel-icon {
+            font-size: 1.8rem;
+            color: #0088cc;
+            background: #edf2f7;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .channel-info h2 {
+            font-size: 1.2rem;
+            color: #2d3748;
+            margin-bottom: 5px;
+        }
+
+        .channel-info p {
+            font-size: 0.9rem;
+            color: #718096;
+        }
+
+        .channel-features {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .feature {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .feature i {
+            color: #667eea;
+            font-size: 1rem;
+            margin-bottom: 5px;
+        }
+
+        .feature span {
+            font-size: 0.8rem;
+            color: #718096;
+        }
+
+        .join-btn {
+            background: linear-gradient(135deg, #0088cc, #00a2ff);
+            color: white;
+            border: none;
+            padding: 14px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .join-btn:active {
+            background: linear-gradient(135deg, #0077b3, #0090e6);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 10px;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.8rem;
+        }
+
+        /* Animation for the Telegram icon */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        /* Mobile-specific adjustments */
+        @media (max-height: 700px) {
+            .container {
+                gap: 15px;
+            }
+            
+            .channel-card {
+                padding: 15px;
+            }
+            
+            .logo {
+                font-size: 3rem;
+            }
+            
+            h1 {
+                font-size: 1.6rem;
+            }
+        }
+
+        @media (max-height: 600px) {
+            body {
+                padding: 15px;
+            }
+            
+            .container {
+                gap: 10px;
+            }
+            
+            .channel-card {
+                padding: 12px;
+            }
+            
+            .logo {
+                font-size: 2.5rem;
+                margin-bottom: 5px;
+            }
+            
+            h1 {
+                font-size: 1.4rem;
+            }
+            
+            .subtitle {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <i class="fab fa-telegram-plane pulse"></i>
+            </div>
+            <h1>Join Our Channels</h1>
+            <p class="subtitle">Select a channel to join instantly</p>
+        </div>
+        
+        <div class="channels">
+         
+            
+            <div class="channel-card" id="channel2">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="channel-info">
+                        <h2>Number Predictions</h2>
+                        <p>Accurate number forecasts & insights</p>
+                    </div>
+                </div>
+                <div class="channel-features">
+                    <div class="feature">
+                        <i class="fas fa-bullseye"></i>
+                        <span>High Accuracy</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Daily Updates</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-chart-bar"></i>
+                        <span>Analytics</span>
+                    </div>
+                </div>
+                <button class="join-btn" data-channel="predictions" data-url="https://t.me/your_predictions_channel">
+                    <i class="fab fa-telegram"></i>
+                    Join Predictions Channel
+                </button>
+            </div>
+            <div class="channel-card" id="channel1">
+                <div class="channel-header">
+                    <div class="channel-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="channel-info">
+                        <h2>Trading Signals</h2>
+                        <p>Daily market analysis & predictions</p>
+                    </div>
+                </div>
+                <div class="channel-features">
+                    <div class="feature">
+                        <i class="fas fa-bolt"></i>
+                        <span>Real-time</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-users"></i>
+                        <span>5k+ Members</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-star"></i>
+                        <span>Free</span>
+                    </div>
+                </div>
+                <button class="join-btn" data-channel="trading" data-url="https://t.me/your_trading_channel">
+                    <i class="fab fa-telegram"></i>
+                    Join Trading Channel
+                </button>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Join both channels for complete coverage</p>
+        </div>
+    </div>
+
+    <script>
+        // Track page view
+        fetch('http://adtelegram.kesug.com/track.php?action=pageview', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                page: 'telegram_channels',
+                timestamp: new Date().toISOString(),
+                userAgent: navigator.userAgent,
+                referrer: document.referrer
+            })
+        });
+    
+        // Channel joining functionality
+        document.querySelectorAll('.join-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const channel = this.getAttribute('data-channel');
+                const url = this.getAttribute('data-url');
+                const originalText = this.innerHTML;
+                
+                // Visual feedback
+                this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Opening...';
+                this.style.background = 'linear-gradient(135deg, #00a86b, #00cc88)';
+                
+                // Track click
+                fetch('http://adtelegram.kesug.com/track.php?action=click', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        channel: channel,
+                        url: url,
+                        timestamp: new Date().toISOString(),
+                        userAgent: navigator.userAgent
+                    })
+                }).then(() => {
+                    // Open the Telegram channel after tracking
+                    window.open(url, '_blank');
+                    
+                    // Reset button after a delay
+                    setTimeout(() => {
+                        this.innerHTML = originalText;
+                        this.style.background = 'linear-gradient(135deg, #0088cc, #00a2ff)';
+                    }, 1500);
+                });
+            });
+        });
+    
+        // Add touch feedback for mobile
+        document.querySelectorAll('.channel-card').forEach(card => {
+            card.addEventListener('touchstart', function() {
+                this.style.transform = 'scale(0.98)';
+            });
+            
+            card.addEventListener('touchend', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
